@@ -95,3 +95,9 @@ footer p { color: var(--grey); margin-top: .5rem; }
   .contact-info li { gap: 1.25rem; font-size: 1rem; }
   .icon { width: 36px; height: 36px; }
 }
+
+/* Impressum und Datenschutz */
+.legal { max-width: 760px; margin: 0 auto; padding: 3rem 1.25rem 4rem; overflow-wrap: break-word; }
+.legal h1 { font-weight: 400; font-size: clamp(1.6rem, 7vw, 2.5rem); line-height: 1.2; }
+.legal h2 { font-size: 1.25rem; text-align: left; margin: 2rem 0 .5rem; }
+.legal p { margin-bottom: .75rem; }
