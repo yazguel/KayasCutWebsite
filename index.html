@@ -128,9 +128,9 @@
         </ul>
       </div>
     </section>
-    <section id="shop" class="section alt shop">
+    <section id="shop" class="section shop">
       <div class="shop-row">
-        <img src="media/shampoo.jpg" alt="OXO Global Regenerating Hair Shampoo, 300 ml" width="244" height="643" loading="lazy">
+        <img src="media/shampoo.webp" alt="OXO Global Regenerating Hair Shampoo, 300 ml" width="224" height="623" loading="lazy">
         <div>
           <p class="eyebrow">Werbung</p>
           <h2><span>Unsere</span> Empfehlung</h2>
@@ -151,6 +151,27 @@
   </footer>
 
   <script>
+    // Sanftes Scrollen zu den Abschnitten
+    document.querySelectorAll('a[href^="#"]').forEach(function (link) {
+      link.addEventListener('click', function (e) {
+        var ziel = document.querySelector(link.getAttribute('href'));
+        if (!ziel || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        e.preventDefault();
+        var start = scrollY;
+        var abstand = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0;
+        var ende = ziel.id === 'top' ? 0 : ziel.getBoundingClientRect().top + start - abstand;
+        ende = Math.max(0, Math.min(ende, document.documentElement.scrollHeight - innerHeight));
+        var t0 = performance.now();
+        requestAnimationFrame(function schritt(t) {
+          var p = Math.min(Math.max((t - t0) / 800, 0), 1);
+          var k = p < 0.5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2;
+          scrollTo({ top: start + (ende - start) * k, behavior: 'instant' });
+          if (p < 1) requestAnimationFrame(schritt);
+        });
+        history.pushState(null, '', link.getAttribute('href'));
+      });
+    });
+
     document.getElementById('form').addEventListener('submit', function (e) {
       e.preventDefault();
       var f = e.target.elements;
