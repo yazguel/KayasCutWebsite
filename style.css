@@ -4,6 +4,7 @@
   --black: #141414;
   --dark: #2b2b2b;
   --grey: #8a8a8a;
+  --gold: #ac8d1f;
   --light: #f2f2f2;
   --white: #fff;
 }
@@ -15,7 +16,7 @@ img { max-width: 100%; display: block; }
 a { color: inherit; }
 ul { list-style: none; }
 h2 { font-size: clamp(1.8rem, 5vw, 2.8rem); font-weight: 400; text-align: center; line-height: 1.2; margin-bottom: 2.5rem; }
-h2 span { color: var(--grey); }
+h2 span { color: var(--gold); }
 
 .nav { position: sticky; top: 0; z-index: 10; display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 1rem 5%; background: var(--black); color: var(--white); }
 .brand img { width: 130px; }
@@ -103,6 +104,14 @@ footer p { color: var(--grey); margin-top: .5rem; }
 .legal p { margin-bottom: .75rem; }
 
 /* Produktempfehlung */
-.shop { text-align: center; }
-.shop h2 { margin-bottom: 1rem; }
+.shop-row { display: grid; grid-template-columns: minmax(0, 260px) minmax(0, 1fr); gap: 3rem; align-items: center; max-width: 900px; margin: 0 auto; }
+.shop-row > img { width: 100%; height: auto; background: var(--white); }
+.shop h2 { text-align: left; margin-bottom: 1rem; }
 .shop .eyebrow { color: #666; margin-bottom: .5rem; }
+.shop .actions { justify-content: flex-start; margin-top: 1.5rem; }
+
+@media (max-width: 600px) {
+  .shop-row { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; text-align: center; }
+  .shop-row > img { max-width: 220px; margin: 0 auto; }
+  .shop h2 { text-align: center; }
+}
