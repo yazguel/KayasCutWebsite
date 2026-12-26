@@ -1,126 +1,146 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Kontaktieren Sie uns für Terminvereinbarungen oder weitere Informationen zu unserem Friseursalon.">
-    <meta name="keywords" content="Friseursalon, Kontakt, Terminvereinbarung, Köln, Haarschnitt, Styling">
-    
-    <title>Friseursalon</title>
-    <link rel="stylesheet" href="style1.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Friseursalon Kaya's Cut in Hürth-Berrenrath: Preise, Termine und Kontakt. Wendelinusplatz 3.">
+  <meta name="theme-color" content="#141414">
+  <title>Kaya's Cut | Friseursalon in Hürth-Berrenrath</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-<body>
-    <!-- Anker am Anfang -->
-    <div id="top"></div>
-    <header>
-        <div class="logo">
-            <img src="logo/logo_transparentKayasCut.png" alt="Logo" width="200">
-        </div>
-        <link href="https://fonts.googleapis.com/css2?family=Lato&display=swap" rel="stylesheet">
-        <div class="wrapper">
-        <nav>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="leistungen.html">Leistungen</a></li>
-                <li><a href="preise.html">Preise</a></li>
-                <li><a href="kontakt.html">Kontakt</a></li>
-            </ul>
-        </nav>
-    </header>
+<body id="top">
+  <header class="nav">
+    <a href="#top" class="brand"><img src="logo/logo.png" alt="Kaya's Cut"></a>
+    <nav aria-label="Hauptmenü">
+      <a href="#preise">Preise</a>
+      <a href="#galerie">Galerie</a>
+      <a href="#bewertungen">Bewertungen</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+  </header>
 
-    <section id="home" class="section">
-        <div class="content">
-            <h1>Wilkomen bei unserem Friseursalon!</h1>
-            <p>Bei uns finden Sie professionelle Friseurleistungen für jeden Stil und Anlass.</p>
-        </div>
-        <div class="frame">
-            <button class="custom-btn btn-3"><span>Jetzt Termin buchen</span></button>
-           </div>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">Friseursalon in Hürth-Berrenrath</p>
+      <h1><img src="logo/logo.png" alt="Kaya's Cut"></h1>
+      <p>Schnitt, Farbe und Pflege für Damen, Herren und Kinder. Termine nach Vereinbarung.</p>
+      <div class="actions">
+        <a class="btn" href="tel:+4915251354800">Termin vereinbaren</a>
+        <a class="btn ghost" href="#preise">Preise ansehen</a>
+      </div>
     </section>
 
-    <section id="services" class="section">
-        <div class="content">
-            <h2>Unsere Leistungen</h2>
-            <p>Wir bieten eine breite Palette von Friseur-Dienstleistungen an, von Haarschnitten und Färbungen bis hin zu Hochsteckfrisuren und Haarverlängerungen.</p>
-            <ul>
-                <li>Haarschnitt</li>
-                <li>Haarfarbe</li>
-                <li>Styling</li>
-                <li>Extensions</li>
-            </ul>
-        </div>
+    <section id="preise" class="section">
+      <h2><span>Unsere</span> Preise</h2>
+      <div class="price-grid">
+        <article class="price-card">
+          <h3>Damen</h3>
+          <ul>
+            <li><span>Schneiden</span><b>ab 32 €</b></li>
+            <li><span>Waschen &amp; Föhnen</span><b>ab 23 €</b></li>
+            <li><span>Schneiden, Föhnen &amp; Ansatz</span><b>85 €</b></li>
+            <li><span>Dauerwelle (komplett)</span><b>80 €</b></li>
+          </ul>
+        </article>
+        <article class="price-card">
+          <h3>Herren</h3>
+          <ul>
+            <li><span>Schneiden</span><b>ab 27 €</b></li>
+            <li><span>Maschinenschnitt</span><b>ab 19 €</b></li>
+          </ul>
+        </article>
+        <article class="price-card">
+          <h3>Kinder</h3>
+          <ul>
+            <li><span>Schneiden</span><b>25 €</b></li>
+          </ul>
+        </article>
+        <article class="price-card">
+          <h3>Farbe</h3>
+          <ul>
+            <li><span>Strähnen (10 Folien)<small>jede weitere Folie 2 €</small></span><b>ab 35 €</b></li>
+            <li><span>Ansatzfarbe</span><b>ab 40 €</b></li>
+          </ul>
+        </article>
+        <article class="price-card">
+          <h3>Keratin</h3>
+          <ul>
+            <li><span>Haarkeratin</span><b>ab 120 €</b></li>
+          </ul>
+        </article>
+        <article class="price-card">
+          <h3>Extras</h3>
+          <ul>
+            <li><span>Hochsteckfrisur</span><b>ab 60 €</b></li>
+            <li><span>Augenbrauen färben / zupfen</span><b>10 €</b></li>
+            <li><span>Wimpern färben</span><b>15 €</b></li>
+          </ul>
+        </article>
+      </div>
     </section>
 
-    <section id="preise">
-        <h2>Preisliste</h2>
-        <table>
-            <thead>
-            <tr>
-                <th>Dienstleistung</th>
-                <th>Preis</th>
-            </tr>
-            <tr>
-                <td>Haarschnitt</td>
-                <td>25 €</td>
-            </tr>
-            <tr>
-                <td>Färben</td>
-                <td>45 €</td>
-            </tr>
-            <tr>
-                <td>Hochsteckfrisur</td>
-                <td>60 €</td>
-            </tr>
-            <tr>
-                <td>Keratin</td>
-                <td>90 €</td>
-            </tr>
-        </thead>
-        </table>
+    <section id="galerie" class="section alt">
+      <h2><span>Unsere</span> Galerie</h2>
+      <div class="gallery">
+        <img src="media/galerie1.jpg" alt="Langes, gestuftes Haar mit Strähnen" width="800" height="1000" loading="lazy">
+        <img src="media/galerie2.jpg" alt="Halboffene Frisur mit Locken und Flechtdetail" width="800" height="1000" loading="lazy">
+        <img src="media/galerie3.jpg" alt="Mittellanges Haar mit Wellen" width="800" height="1000" loading="lazy">
+        <img src="media/galerie4.jpg" alt="Glattes blondes Haar" width="800" height="1000" loading="lazy">
+      </div>
     </section>
 
-    <section id="gallery" class="section">
-        <div class="content">
-            <h2>Bildergalerie</h2>
-            <div class="image-gallery">
-                <img src="media/haare1.jpg" alt="Haarschnitt 1" class="bild">
-                <img src="media/haare2.jpg" alt="Haarschnitt 2" class="bild">
-                <img src="media/haare3.jpg" alt="Haarschnitt 3" class="bild">
-        </div>
+    <section id="bewertungen" class="section">
+      <h2><span>Unsere</span> Bewertungen</h2>
+      <div class="reviews">
+        <!-- Echte Google-Bewertungen hier einfügen (Wortlaut unverändert, mit Einverständnis).
+             Pro Bewertung diesen Block außerhalb des Kommentars kopieren:
+
+        <figure class="review">
+          <div class="stars" aria-label="5 von 5 Sternen">★★★★★</div>
+          <blockquote>Text der Bewertung</blockquote>
+          <figcaption>Vorname N. · Google</figcaption>
+        </figure>
+        -->
+      </div>
+      <p class="center">Lesen Sie unsere Bewertungen direkt bei Google oder teilen Sie Ihre eigene Erfahrung.</p>
+      <p class="center"><a class="btn dark" href="https://share.google/MQlYbnwAvklnobAef" target="_blank" rel="noopener">Bewertungen auf Google</a></p>
     </section>
 
-    <section id="contact" class="section">
-        <div class="content">
-            <h2>Kontakt</h2>
-            <p>Besuchen Sie uns in unserem Salon oder vereinbaren Sie einen Termin telefonisch oder per E-Mail. Wir freuen uns auf Sie!</p>
-            <p>Adresse: Haarsalon Str.123 , Köln</p>
-            <p>Tel.: 0123 456789</p>
-            <p>E-Mail: info@haarsalon.de</p>
-        </div>
+    <section id="kontakt" class="contact">
+      <div class="contact-form">
+        <h2><span>Schreiben Sie</span> uns.</h2>
+        <form id="form">
+          <input name="name" aria-label="Name" placeholder="Ihr Name" autocomplete="name" required>
+          <input name="email" type="email" aria-label="E-Mail" placeholder="Ihre E-Mail-Adresse" autocomplete="email" required>
+          <textarea name="nachricht" aria-label="Nachricht" placeholder="Ihre Nachricht" rows="2" required></textarea>
+          <button class="btn" type="submit">Per WhatsApp senden</button>
+          <p class="hint">Es öffnet sich WhatsApp mit Ihrer Nachricht. Dort bitte noch auf „Senden“ tippen.</p>
+        </form>
+      </div>
+      <div class="contact-info">
+        <h2>Kontakt</h2>
+        <ul>
+          <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.5a8 8 0 0 0-8 8c0 5.6 8 13 8 13s8-7.4 8-13a8 8 0 0 0-8-8Zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6Z"/></svg><a href="https://share.google/MQlYbnwAvklnobAef" target="_blank" rel="noopener">Wendelinusplatz 3<br>50354 Hürth-Berrenrath</a></li>
+          <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1Z"/></svg><a href="tel:+4915251354800">0152 51354800</a></li>
+          <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></g><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/></svg><a href="https://www.instagram.com/kayascut/" target="_blank" rel="noopener">@kayascut</a></li>
+          <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></svg><p><strong>Öffnungszeiten:</strong><br>Termine nach Vereinbarung</p></li>
+        </ul>
+      </div>
     </section>
+  </main>
 
-    <section id="termin" class="section">
-        <div class="content">
-            <h2>Terminvereinbarung</h2>
-            <form action="/submit" method="post">
-                <label for="name">Name:</label>
-                <input type="text" id="name" name="name" placeholder="Ihr Name" required><br><br>
-    
-                <label for="email">E-Mail:</label>
-                <input type="email" id="email" name="email" placeholder="Ihre E-Mail" required><br><br>
-    
-                <label for="nachricht">Nachricht:</label><br>
-                <textarea id="nachricht" name="nachricht" rows="4" placeholder="Ihre Nachricht" required></textarea><br><br>
-    
-                <input type="submit" value="Absenden">
-            </form>
-        </div>
-    </section>
+  <footer>
+    <a href="#top">Zurück nach oben</a>
+    <p>© 2026 Kaya's Cut</p>
+  </footer>
 
-    <footer>
-        <a href="#top">Zurück zum Anfang</a>
-        <p>&copy; 2024 Friseursalon. All rights reserved.</p>
-    </footer>
-    </div>
+  <script>
+    document.getElementById('form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var f = e.target.elements;
+      var text = 'Hallo Kaya\'s Cut,\n' + f.nachricht.value + '\n\nName: ' + f.name.value + '\nE-Mail: ' + f.email.value;
+      location.href = 'https://wa.me/4915251354800?text=' + encodeURIComponent(text);
+    });
+  </script>
 </body>
 </html>
