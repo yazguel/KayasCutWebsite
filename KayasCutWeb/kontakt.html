@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+    <nav>
+        <!-- Link zur Startseite -->
+        <a href="index.html">Zur Startseite</a>
+    </nav>
+    <main>
+        <h1>Kontakt</h1>
+    </main>
+            <p>Besuchen Sie uns in unserem Salon oder vereinbaren Sie einen Termin telefonisch oder per E-Mail. Wir freuen uns auf Sie!</p>
+            <p>Adresse: Haarsalon Str.123 , Köln</p>
+            <p>Tel.: 0123 456789</p>
+            <p>Email: info@haarsalon.de</p>
+
+            <br><h1>Terminvereinbarung</h1>
+            <section id="termin" class="section">
+                <div class="content">
+                   
+                    <form action="/submit" method="post">
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" name="name" placeholder="Ihr Name" required><br><br>
+            
+                        <label for="email">E-Mail:</label>
+                        <input type="email" id="email" name="email" placeholder="Ihre E-Mail" required><br><br>
+            
+                        <label for="nachricht">Nachricht:</label><br>
+                        <textarea id="nachricht" name="nachricht" rows="4" placeholder="Ihre Nachricht" required></textarea><br><br>
+            
+                        <input type="submit" value="Absenden">
+                    </form>
+                </div>
+            </section>
+</body>
+</html>

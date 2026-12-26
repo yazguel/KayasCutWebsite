@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kontaktieren Sie uns für Terminvereinbarungen oder weitere Informationen zu unserem Friseursalon.">
+    <meta name="keywords" content="Friseursalon, Kontakt, Terminvereinbarung, Köln, Haarschnitt, Styling">
+    
+    <title>Friseursalon</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+    <!-- Anker am Anfang -->
+    <div id="top"></div>
+    <header>
+        <div class="logo">
+            <img src="logo/logo_transparentKayasCut.png" alt="Logo" width="200">
+        </div>
+        <link href="https://fonts.googleapis.com/css2?family=Lato&display=swap" rel="stylesheet">
+        <div class="wrapper">
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="leistungen.html">Leistungen</a></li>
+                <li><a href="preise.html">Preise</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="section">
+        <div class="content">
+            <h1>Wilkomen bei unserem Friseursalon!</h1>
+            <p>Bei uns finden Sie professionelle Friseurleistungen für jeden Stil und Anlass.</p>
+        </div>
+        <div class="frame">
+            <button class="custom-btn btn-3"><span>Jetzt Termin buchen</span></button>
+           </div>
+    </section>
+
+    <section id="services" class="section">
+        <div class="content">
+            <h2>Unsere Leistungen</h2>
+            <p>Wir bieten eine breite Palette von Friseur-Dienstleistungen an, von Haarschnitten und Färbungen bis hin zu Hochsteckfrisuren und Haarverlängerungen.</p>
+            <ul>
+                <li>Haarschnitt</li>
+                <li>Haarfarbe</li>
+                <li>Styling</li>
+                <li>Extensions</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="preise">
+        <h2>Preisliste</h2>
+        <table>
+            <thead>
+            <tr>
+                <th>Dienstleistung</th>
+                <th>Preis</th>
+            </tr>
+            <tr>
+                <td>Haarschnitt</td>
+                <td>25 €</td>
+            </tr>
+            <tr>
+                <td>Färben</td>
+                <td>45 €</td>
+            </tr>
+            <tr>
+                <td>Hochsteckfrisur</td>
+                <td>60 €</td>
+            </tr>
+            <tr>
+                <td>Keratin</td>
+                <td>90 €</td>
+            </tr>
+        </thead>
+        </table>
+    </section>
+
+    <section id="gallery" class="section">
+        <div class="content">
+            <h2>Bildergalerie</h2>
+            <div class="image-gallery">
+                <img src="media/haare1.jpg" alt="Haarschnitt 1" class="bild">
+                <img src="media/haare2.jpg" alt="Haarschnitt 2" class="bild">
+                <img src="media/haare3.jpg" alt="Haarschnitt 3" class="bild">
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <div class="content">
+            <h2>Kontakt</h2>
+            <p>Besuchen Sie uns in unserem Salon oder vereinbaren Sie einen Termin telefonisch oder per E-Mail. Wir freuen uns auf Sie!</p>
+            <p>Adresse: Haarsalon Str.123 , Köln</p>
+            <p>Tel.: 0123 456789</p>
+            <p>E-Mail: info@haarsalon.de</p>
+        </div>
+    </section>
+
+    <section id="termin" class="section">
+        <div class="content">
+            <h2>Terminvereinbarung</h2>
+            <form action="/submit" method="post">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" placeholder="Ihr Name" required><br><br>
+    
+                <label for="email">E-Mail:</label>
+                <input type="email" id="email" name="email" placeholder="Ihre E-Mail" required><br><br>
+    
+                <label for="nachricht">Nachricht:</label><br>
+                <textarea id="nachricht" name="nachricht" rows="4" placeholder="Ihre Nachricht" required></textarea><br><br>
+    
+                <input type="submit" value="Absenden">
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <a href="#top">Zurück zum Anfang</a>
+        <p>&copy; 2024 Friseursalon. All rights reserved.</p>
+    </footer>
+    </div>
+</body>
+</html>

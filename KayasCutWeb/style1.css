@@ -1,0 +1,130 @@
+body {
+    display: flexbox;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333; /* Textfarbe wird vererbt */
+}
+/* Kaskadierung */
+p {
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+h1, h2, h3 {
+    font-family: 'Verdana', sans-serif;
+    color: #525151;
+}
+
+/* Positionierung */
+header {
+    width: 100%;
+    background-color: #0f0f0f;
+    color: white;
+    text-align: center;
+}
+
+nav ul { /* stichpunkte weg*/
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li { /* nebeneinander */
+    display: inline;
+    margin: 0 1rem;
+}
+
+nav ul li a { /* link farbe */
+    color: white;
+    text-decoration: none;
+} 
+
+/* Navigation Hover-Effekt */
+nav ul li a:hover {
+    text-decoration: underline;
+    color: white;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: white;
+}
+
+#gallery .bild:hover {
+    transform: scale(1.1);
+}
+
+.bild-container {
+    display: block;
+    justify-content: center;   
+    gap: 30px;               /* Abstand zwischen den Bildern */
+    margin: 20px 0;          /* Abstand oben und unten */
+}
+
+.bild {
+    width: 200px;             
+    height: 200px;
+    object-fit: cover;                     
+}
+
+
+ul li > a {
+    font-weight: bold;
+    color: #007bff;
+}
+
+/* Boxmodell */
+.section {
+    padding: 2rem;
+    margin: 20px;
+    background-color: #fafafa;
+    border-radius: 5px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+#preise {
+    padding: 2rem;
+    margin: 20px;
+    background-color: #fafafa;
+    border-radius: 5px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Pseudo-Selektoren: Hover-Effekte */
+section:hover {
+    background-color: #f0f0f0;
+}
+
+footer {
+    bottom: 0;
+    width: 100%;
+    background-color:#0f0f0f;
+    ;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+}
+
+/* Flexbox-Layout für kleinere Bildschirme (Tablets, Smartphones) */
+@media only screen and (max-width: 768px) {
+    .wrapper {
+        grid-template-columns: 1fr; /* Navigation und Content untereinander anordnen */
+        grid-template-areas:
+            "header"
+            "main"
+            "footer";
+    }
+    nav ul {
+        padding: 0;
+    }
+
+    nav ul li {
+        display: flex;
+        justify-content: center;
+        padding: 0.5rem;
+        border-top: 1px solid #444;
+    }
+}
+
+
